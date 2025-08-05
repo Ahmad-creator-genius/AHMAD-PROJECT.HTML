@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Airbnb Login</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/6/69/Airbnb_Logo_B%C3%A9lo.svg" type="image/svg+xml">
+</head>
+<body>
+  <main class="container">
+    <div class="logo">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Airbnb_Logo_B%C3%A9lo.svg/1200px-Airbnb_Logo_B%C3%A9lo.svg.png" alt="Airbnb logo">
+    </div>
+    <h2>Welcome to Airbnb</h2>
+
+    <form action="/submit-login" method="POST" aria-label="Phone login form">
+      <div class="form-group">
+        <label for="country-code">Country code</label>
+        <select id="country-code" name="country-code" required>
+          <option value="">Select your country</option>
+          <option value="234">Nigeria (+234)</option>
+          <option value="1">United States (+1)</option>
+          <option value="44">United Kingdom (+44)</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="phone-number">Phone number</label>
+        <input type="tel" id="phone-number" name="phone-number" placeholder="Enter your phone number" required pattern="[0-9]{10}" aria-describedby="phone-help">
+        <small id="phone-help">Enter a 10-digit number without spaces or dashes.</small>
+      </div>
+
+      <p class="info-text">
+        We'll call or text you to confirm your number. Standard message and data rates apply. 
+        <a href="#">Privacy Policy</a>
+      </p>
+
+      <button type="submit" class="continue-btn">Continue</button>
+    </form>
+
+    <div class="alternative-login" aria-label="Alternative login options">
+      <button type="button" onclick="loginWithGoogle()" aria-label="Continue with Google">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Google_%22G%22_Logo.svg/512px-Google_%22G%22_Logo.svg.png" alt="Google logo">
+        Continue with Google
+      </button>
+
+      <button type="button" onclick="loginWithApple()" aria-label="Continue with Apple">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Apple_logo_black.svg/512px-Apple_logo_black.svg.png" alt="Apple logo">
+        Continue with Apple
+      </button>
+
+      <button type="button" onclick="loginWithEmail()" aria-label="Continue with Email">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Mail_%28iOS%29.svg/512px-Mail_%28iOS%29.svg.png" alt="Email icon">
+        Continue with Email
+      </button>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-section">
+      <h3>Support</h3>
+      <ul>
+        <li><a href="#">Help Center</a></li>
+        <li><a href="#">AirCover</a></li>
+        <li><a href="#">Anti-discrimination</a></li>
+        <li><a href="#">Disability support</a></li>
+        <li><a href="#">Cancellation options</a></li>
+        <li><a href="#">Report neighborhood concern</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>Hosting</h3>
+      <ul>
+        <li><a href="#">Airbnb your home</a></li>
+        <li><a href="#">Airbnb your experience</a></li>
+        <li><a href="#">Airbnb your service</a></li>
+        <li><a href="#">AirCover for Hosts</a></li>
+        <li><a href="#">Hosting resources</a></li>
+        <li><a href="#">Community forum</a></li>
+        <li><a href="#">Hosting responsibly</a></li>
+        <li><a href="#">Airbnb-friendly apartments</a></li>
+        <li><a href="#">Join a free Hosting class</a></li>
+        <li><a href="#">Find a co-host</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>Airbnb</h3>
+      <ul>
+        <li><a href="#">2025 Summer Release</a></li>
+        <li><a href="#">Newsroom</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Investors</a></li>
+        <li><a href="#">Gift cards</a></li>
+        <li><a href="#">Airbnb.org emergency stays</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Airbnb, Inc. · <a href="#">Terms</a> · <a href="#">Sitemap</a> · <a href="#">Privacy</a> · <a href="#">Your Privacy Choices</a></p>
+      <div class="footer-language">
+        <a href="#">English (US)</a>
+        <a href="#">$ USD</a>
+        <a href="#"><img src="facebook-icon.png" alt="Facebook icon"></a>
+        <a href="#"><img src="twitter-icon.png" alt="Twitter icon"></a>
+        <a href="#"><img src="instagram-icon.png" alt="Instagram icon"></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function loginWithGoogle() {
+      alert("Google login not yet implemented.");
+    }
+
+    function loginWithApple() {
+      alert("Apple login not yet implemented.");
+    }
+
+    function loginWithEmail() {
+      alert("Email login not yet implemented.");
+    }
+  </script>
+</body>
+</html>
