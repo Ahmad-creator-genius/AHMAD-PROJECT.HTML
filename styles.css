@@ -1,4 +1,4 @@
-/* Reset and base styles */
+
 * {
   margin: 0;
   padding: 0;
@@ -12,7 +12,7 @@ body {
   line-height: 1.6;
 }
 
-/* Container */
+
 .container {
   max-width: 400px;
   margin: 40px auto;
@@ -23,20 +23,20 @@ body {
   text-align: center;
 }
 
-/* Logo */
+
 .logo img {
   width: 80px;
   margin-bottom: 20px;
 }
 
-/* Headings */
+
 h2 {
   font-size: 24px;
   margin-bottom: 20px;
   color: #222;
 }
 
-/* Form */
+
 form {
   text-align: left;
 }
@@ -68,7 +68,7 @@ select:focus {
   outline: none;
 }
 
-/* Info Text */
+
 .info-text {
   font-size: 14px;
   color: #666;
@@ -84,7 +84,7 @@ select:focus {
   text-decoration: underline;
 }
 
-/* Continue Button */
+
 .continue-btn {
   width: 100%;
   padding: 12px;
@@ -102,7 +102,7 @@ select:focus {
   background-color: #e0484d;
 }
 
-/* Alternative Login */
+
 .alternative-login {
   margin-top: 30px;
 }
@@ -132,7 +132,7 @@ select:focus {
   height: 20px;
 }
 
-/* Footer */
+
 footer {
   margin-top: 60px;
   padding: 40px 20px;
@@ -203,7 +203,7 @@ footer {
   vertical-align: middle;
 }
 
-/* Responsive Enhancements */
+
 @media (max-width: 480px) {
   .container {
     padding: 16px;
@@ -220,3 +220,4 @@ footer {
     padding: 10px;
   }
 }
+
